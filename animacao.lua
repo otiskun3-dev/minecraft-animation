@@ -1,5 +1,3 @@
--- Generated with sanjuuni
--- https://sanjuuni.madefor.cc
 do
 local image, palette = {
     {
@@ -4726,8 +4724,6 @@ for y, r in ipairs(image) do
 end
 end
 sleep(0.18)
--- Generated with sanjuuni
--- https://sanjuuni.madefor.cc
 do
 local image, palette = {
     {
